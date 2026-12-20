@@ -98,5 +98,10 @@ You cannot govern, assess risk, or ensure compliance for systems you cannot see.
 
 ## Practice More
 
-- Free 20-question AIGP sample (no account required): **[Start free AIGP practice exam](https://passitstudy.com/en/demo/?cert=iapp_aigp&tab=exam#demo)**
-- Full AIGP blueprint and study pack (1,189 explained questions in EN/ES/PT): **[PassIT AIGP page](https://passitstudy.com/en/certifications/iapp_aigp/)**
+- Explained sample questions (no sign-up): **[Read AIGP practice questions](https://passitstudy.com/en/certifications/iapp_aigp/practice/)** ([ES](https://passitstudy.com/certifications/iapp_aigp/practice/) | [PT-BR](https://passitstudy.com/pt-br/certifications/iapp_aigp/practice/))
+- Free 20-question timed mock exam: **[Start free AIGP practice exam](https://passitstudy.com/en/demo/iapp_aigp/#demo)**
+- Full AIGP blueprint and study pack (1,189 explained questions, flashcards, cheatsheet, and guide in EN/ES/PT, €2.99 one-time for this certification): **[PassIT AIGP page](https://passitstudy.com/en/certifications/iapp_aigp/)**
+
+## Related Free Study Guides
+
+[Microsoft AI-103](https://github.com/jsaproject/azure-ai-103-study-guide) · [AWS AIF-C01](https://github.com/jsaproject/aws-aif-c01-study-guide) · [AWS AIP-C01](https://github.com/jsaproject/aws-aip-c01-study-guide) · [Anthropic Claude Architect (CCAR-F)](https://github.com/jsaproject/anthropic-claude-architect-study-guide) · [Google Cloud Generative AI Leader](https://github.com/jsaproject/gcp-generative-ai-leader-study-guide) · [NVIDIA NCA-GENL](https://github.com/jsaproject/nvidia-nca-genl-study-guide) · [Zabbix 7.0 ZCP](https://github.com/jsaproject/zabbix-7-zcp-study-guide)
